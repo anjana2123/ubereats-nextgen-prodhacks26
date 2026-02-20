@@ -1,5 +1,5 @@
-# UberEats Next Gen
-### BTG ProdHacks 2026 — Product Track
+# UberEats Next Gen (Binary Brains)
+### BTG ProdHacks 2026 - Product Track
 
 A next-generation food platform built on top of UberEats, submitted for BTG ProdHacks 2026 at Carnegie Mellon University.
 
@@ -80,7 +80,7 @@ The best way to experience it is to start at `/landing` and follow the flow from
 
 ## Notes
 
-- All user data is stored in `sessionStorage` — nothing is sent to any external server beyond the Anthropic API for AI generation.
+- All user data is stored in `sessionStorage` - nothing is sent to any external server beyond the Anthropic API for AI generation.
 - The Voice AI uses Claude to interpret natural language commands and map them to filters, restaurant selections, and cart actions.
 - UberFit uses the Mifflin-St Jeor formula for BMR and TDEE calculations.
 - FlavorForge profile data is shared with UberFit so the onboarding pre-fills your dietary preferences if you've already completed one.
