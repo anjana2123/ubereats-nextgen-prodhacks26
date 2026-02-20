@@ -87,4 +87,4 @@ The best way to experience it is to start at `/landing` and follow the flow from
 
 ---
 
-*Built in 48 hours at BTG ProdHacks 2026, Carnegie Mellon University.*
+*Built for BTG ProdHacks 2026, Carnegie Mellon University.*
