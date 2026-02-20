@@ -3,7 +3,7 @@
 
 A next-generation food platform built on top of UberEats, submitted for BTG ProdHacks 2026 at Carnegie Mellon University.
 
-We built three features around one core idea — **food is how people connect.**
+We built three features around one core idea - **food is how people connect.**
 
 ---
 
@@ -18,11 +18,11 @@ We built three features around one core idea — **food is how people connect.**
 
 ## What We Built
 
-**Voice AI** — Talk to UberEats like a friend. Order food, browse menus, apply filters, and checkout entirely hands-free using natural language. Works for any scenario, not just "reorder" or "track order" like existing voice tools.
+**Voice AI** - Talk to UberEats like a friend. Order food, browse menus, apply filters, and checkout entirely hands-free using natural language. Works for any scenario, not just "reorder" or "track order" like existing voice tools.
 
-**FlavorForge** — A social food discovery platform. Take a short quiz about your cuisine preferences, vibe, and music taste. Get a personalised restaurant feed, browse food reels, and connect with people who share your food profile.
+**FlavorForge** - A social food discovery platform. Take a short quiz about your cuisine preferences, vibe, and music taste. Get a personalised restaurant feed, browse food reels, and connect with people who share your food profile.
 
-**UberFit** — A fitness-integrated meal planner inspired by the myth of Sisyphus. Input your body stats and goals, get a daily AI-generated meal plan tailored to your macros, and log your meals to push the boulder up the hill. Every meal links to either a full recipe or a direct UberEats order.
+**UberFit** - A fitness-integrated meal planner inspired by the myth of Sisyphus. Input your body stats and goals, get a daily AI-generated meal plan tailored to your macros, and log your meals to push the boulder up the hill. Every meal links to either a full recipe or a direct UberEats order.
 
 ---
 
